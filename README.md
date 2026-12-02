@@ -1,8 +1,8 @@
 # Veteran Resources
 
-Organized, cited pages and links for veteran students and the people who help them. Every link here goes to the issuer (VA, the statute, or the school) or to a page built from those sources with the source beside each line. Nothing here is a VA decision.
+Organized, cited pages and links for veteran students and the people who help them. Most links go to the issuer (VA, the statute or the school) or to a page built from those sources, with the source beside each line. A few go to my own related projects, marked as such. Nothing here is a VA decision.
 
-The site root is the campus office's hub: every page in one place. A veteran finds the kit from the poster, its QR code, or one page's address.
+The site root collects every page in one place. The poster and its QR code open the kit's front door.
 
 ## Education benefits
 
@@ -12,7 +12,7 @@ Which VA education benefit you are on, what a semester pays, and what the school
 - [Semester Pay Planner](https://ferrelldevin.github.io/veteran-resources/education/odu-benefits-kit/planner/): Sessions, classes, credits → the monthly housing or subsistence figure per stretch of the term.
 - [Which Benefit Am I On](https://ferrelldevin.github.io/veteran-resources/education/odu-benefits-kit/benefit/): Answer a question or two: which benefit you have, what it pays this year with VA's dates, and who to ask.
 - [Front-Desk Map](https://ferrelldevin.github.io/veteran-resources/education/odu-benefits-kit/desk/): For the office: pick what the student said, answer one check, and get the steps, who to hand it to, and when it is done.
-- [Chapter 31 training-time worksheet (case study)](https://github.com/ferrelldevin/va-chapter31-worksheet): The kit's ancestor: turning certified credit hours into VA training time and what it pays, cited to 38 CFR, including the review that failed it. Repository.
+- [Chapter 31 training-time worksheet (case study)](https://github.com/ferrelldevin/va-chapter31-worksheet): The kit's ancestor: turning certified credit hours into VA training time and what it pays, cited to 38 CFR, including the review that failed it. Repository (my own project).
 - [Post-9/11 GI Bill rates](https://www.va.gov/education/benefit-rates/post-9-11-gi-bill-rates/): Housing, tiers, the more-than-50% rule, exclusions. Rate year 2026-08-01 → 2027-07-31.
 - [Education benefit rates: Chapters 30, 1606, 35, STEM](https://www.va.gov/education/benefit-rates/): The other chapters' tables; the FY tables change 2026-10-01.
 - [Chapter 31 subsistence rates, FY2026](https://www.benefits.va.gov/vocrehab/vrerates26.asp): 2025-10-01 → 2026-09-30.
@@ -61,7 +61,7 @@ Leaving service, or recently out: the programs that run before and after the las
 
 Getting from service to work: VA's employment programs, and tools for the paperwork.
 
-- [resume-gate](https://github.com/ferrelldevin/resume-gate): A resume generator whose build fails when the resume claims something the author cannot defend. Repository, with the adversarial review that shaped it.
+- [resume-gate](https://github.com/ferrelldevin/resume-gate): A resume generator whose build fails on claims from a list the author cannot defend, and the adversarial review that found what that gate missed. Repository (my own project).
 - [Veteran Readiness and Employment (Chapter 31)](https://www.va.gov/careers-employment/vocational-rehabilitation/): The program page: tracks, eligibility, how to apply.
 
 ## Claims, ratings and help
@@ -74,15 +74,15 @@ Where a disability claim, a rating question, or any question in writing goes, an
 
 ## Study sheets for ODU courses
 
-Not veteran-specific, but built for the same students: printable study sheets, on the syllabus, every figure checked.
+Not veteran-specific, but built for the same students: printable study sheets that follow the syllabus.
 
-- [studykit](https://github.com/ferrelldevin/studykit): Free, printable study sheets for ODU courses. Repository and pages.
-- [Chapter 9 Field Guide (MATH 212)](https://ferrelldevin.github.io/veteran-resources/study/calc2-ch9/): Sequences and series, 9.1 to 9.10: plain-words terms, cited rules, a worked example and answer-first practice cards for every section, a mixed deck and a one-screen test map. Every answer machine-checked.
+- [studykit](https://github.com/ferrelldevin/studykit): Free, printable study sheets for ODU courses. Repository and pages (my own project).
+- [Chapter 9 Field Guide (MATH 212)](https://ferrelldevin.github.io/veteran-resources/study/calc2-ch9/): Sequences and series, 9.1 to 9.10: plain-words terms, cited rules, a worked example and answer-first practice cards for every section, a mixed deck and a one-screen test map.
 
 ## Printouts
 
-The poster for students walking by: https://ferrelldevin.github.io/veteran-resources/print/
+A print-ready poster that points to the kit: https://ferrelldevin.github.io/veteran-resources/print/
 
-Built from a catalog and the source of record by scripts in a private workshop repository; every page that computes a figure passed an independent judge before it was published here. The ODU Veteran Benefits Kit was first published at https://ferrelldevin.github.io/vetkit/, which now redirects here.
+Built from a catalog and the source of record by scripts in a private workshop repository. Each page that computes a figure was reviewed by a separate AI model before it was published here; the review records are kept privately. The ODU Veteran Benefits Kit was first published at https://ferrelldevin.github.io/vetkit/, which now redirects here.
 
 Not an official VA document. Selection, arrangement and editorial content © 2026 Devin Ferrell, produced with AI assistance. Use and share freely within a veterans or military benefits office; not for resale.
