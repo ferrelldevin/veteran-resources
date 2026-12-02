@@ -85,4 +85,11 @@ A print-ready poster that points to the kit: https://ferrelldevin.github.io/vete
 
 Built from a catalog and the source of record by scripts in a private workshop repository. Each page that computes a figure was reviewed by a separate AI model before it was published here; the review records are kept privately. The ODU Veteran Benefits Kit was first published at https://ferrelldevin.github.io/vetkit/, which now redirects here.
 
+## Checking the links
+
+The `links` check (`.github/workflows/links.yml`) tests every link on every pull request, every push and every Monday, and opens an issue when the weekly run finds a dead one. It skips KnowVA, VA's handbook site, because KnowVA answers any non-browser request with a 404, even for pages that exist. Check the two KnowVA links by hand once a month: open each in a browser and confirm the handbook loads.
+
+- [School Certifying Official Handbook](https://www.knowva.ebenefits.va.gov/system/templates/selfservice/va_ssnew/help/customer/locale/en-US/portal/554400000001018/content/554400000149088/School-Certifying-Official-Handbook-On-line) (Revision 8.00, August 13, 2026 when last checked on 2026-12-02)
+- [VR&E School Certifying Official Handbook](https://www.knowva.ebenefits.va.gov/system/templates/selfservice/va_ssnew/help/customer/locale/en-US/portal/554400000001018/content/554400000260798/VRE-School-Certifying-Official-Handbook) (updated December 2024 when last checked on 2026-12-02)
+
 Not an official VA document. Selection, arrangement and editorial content © 2026 Devin Ferrell, produced with AI assistance. Use and share freely within a veterans or military benefits office; not for resale.

@@ -1,6 +1,9 @@
 # Link check: every link on the published site, internal and external.
 # Runs on each pull request and push to main, and weekly, because the VA and ODU pages
 # the kit cites move without notice. Bot-blocking answers (403, 429) count as reachable.
+# KnowVA (the SCO handbooks) is excluded: it answers every non-browser request with a 404,
+# real pages and made-up addresses alike (tested 2026-12-02), so this check can't see it.
+# Those links are checked by hand in a browser once a month instead.
 name: links
 on:
   push:
@@ -29,6 +32,7 @@ jobs:
             --remap 'https://ferrelldevin.github.io/veteran-resources/(.*) file://${{ github.workspace }}/$1'
             --index-files index.html
             --exclude-path .git
+            --exclude 'knowva\.ebenefits\.va\.gov'
             '**/*.html'
           fail: false
       - name: List each dead link as an annotation
